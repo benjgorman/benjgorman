@@ -1,14 +1,17 @@
-## Hello!
+# Hi, I'm Ben.
 
-### My name is **Ben**. 
+Principal Academic in Computer Science at Bournemouth University, UK.
 
-### About Me
-* I am a Prinicpal Academic in Computer Science in the School of Computing & Engineering at Bournemouth University, where I research Accessibility and HCI :man_teacher:.
+Teaching computing and software engineering.
 
-### Where do you usually find me?
+Researching how people consume digital content, how we make it more accessible, and how generative AI changes the way we learn and create.
 
-* [**My Website**](http://benjgorman.com/)
+Currently excited by how modern development tools and AI are shrinking the gap between having an idea and realising it.
 
-### Contact Me
+Fond of spinning up ideas, tinkering with technology and seeing how far I can push a concept.
 
-*  @ me on [**Twitter**](https://twitter.com/benjgorman)
+More ideas than time.
+
+<img src="./svg_test.svg" width="100%" alt="An animated DRADIS scanner detecting incoming new ideas." />
+
+[benjgorman.com](https://benjgorman.com)
