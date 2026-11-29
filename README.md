@@ -13,7 +13,6 @@ Currently excited by how modern development tools and AI are shrinking the gap b
 Fond of spinning up ideas, tinkering with technology and seeing how far I can push a concept.
 
 More ideas than time.
-
 <br clear="all" />
 
 [benjgorman.com](https://benjgorman.com)
@@ -29,3 +28,4 @@ Things I work with:
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
