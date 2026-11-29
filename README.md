@@ -1,6 +1,6 @@
 # Hi, I'm Ben.
 
-<img align="right" src="./svg_test.svg" width="40%" alt="An animated DRADIS scanner detecting incoming new ideas." />
+<img align="right" src="./svg_test.svg" width="50%" alt="An animated DRADIS scanner detecting incoming new ideas." />
 
 Principal Academic in Computer Science at Bournemouth University, UK.
 
