@@ -4,7 +4,7 @@
  <radialGradient id="screen" cx="50%" cy="75%" r="80%"><stop stop-color="#092331"/><stop offset="1" stop-color="#03080e"/></radialGradient>
  <linearGradient id="frame" x2="0" y2="1"><stop stop-color="#ffb52d"/><stop offset=".5" stop-color="#e87d12"/><stop offset="1" stop-color="#ffac28"/></linearGradient>
  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b7ff" stop-opacity="0"/><stop offset="1" stop-color="#40dfff" stop-opacity=".32"/></linearGradient>
- <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#70c7e8" stroke-opacity=".095" stroke-width=".7"/><path d="M0 3H4" stroke="#000" stroke-opacity=".26" stroke-width="1"/></pattern>
+ <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#70c7e8" stroke-opacity=".065" stroke-width=".7"/><path d="M0 3H4" stroke="#000" stroke-opacity=".10" stroke-width="1"/></pattern>
  <clipPath id="fan"><path d="M360 483 L59.76 288.02 A358 358 0 0 1 660.24 288.02 Z"/></clipPath>
  <g id="friendly" fill="none" stroke="#83f6a3" stroke-width="1.6" stroke-linejoin="round"><path d="M0 -8L7 5 0 2 -7 5Z M0 -3V2"/><path d="M-12 -7V-12H-7 M7 -12H12V-7 M12 7V12H7 M-7 12H-12V7" opacity=".75"/></g>
  <g id="idea" fill="none" stroke="#ffc14b" stroke-width="1.8"><circle r="11" stroke-dasharray="12 5"/><path d="M0 -15V-11 M15 0H11 M0 15V11 M-15 0H-11 M0 -6L6 5H-6Z"/><circle r="17" opacity=".15"/></g>
@@ -21,15 +21,27 @@
  @keyframes alert {0%,12%,24%,34%,46%,56%,68%,100%{opacity:0}14%,22%,36%,44%,58%,66%{opacity:1}}
  .halo {animation:breathe 3s ease-in-out infinite;} @keyframes breathe {0%,100%{opacity:.3}50%{opacity:.9}}
  @media(prefers-reduced-motion:reduce){.sweep,.a,.b,.c,.alert,.halo{animation:none!important;} .a,.b,.c,.alert{opacity:1;}}
+ .interference { animation: interference 32s linear infinite; }
+ /* Brief horizontal signal jitter at each acquisition; otherwise perfectly still. */
+ @keyframes interference {
+   0%,12%,14%,34%,36%,56%,58%,100% { transform: translate(0,0); }
+   12.3%,34.3%,56.3% { transform: translate(2px,-.6px); }
+   12.6%,34.6%,56.6% { transform: translate(-2.5px,.5px); }
+   12.9%,34.9%,56.9% { transform: translate(1.5px,0); }
+   13.2%,35.2%,57.2% { transform: translate(-1px,0); }
+   13.5%,35.5%,57.5% { transform: translate(0,0); }
+ }
+ @media(prefers-reduced-motion:reduce){.interference{animation:none!important;}}
 </style>
-<rect width="720" height="540" rx="7" fill="#03080e"/>
-<path d="M26 12H694L708 26V514L694 528H26L12 514V26Z" fill="url(#screen)" stroke="#8e480c" stroke-width="7"/>
+
+<path d="M26 12H694L708 26V514L694 528H26L12 514V26Z" fill="none" stroke="#8e480c" stroke-width="7"/>
 <path d="M26 12H694L708 26V514L694 528H26L12 514V26Z" fill="none" stroke="url(#frame)" stroke-width="3"/>
 <path d="M25 48V32L35 22H175L153 48Z M546 22H685L695 32V48H567Z" fill="#2b1a0c" stroke="#b86a17"/>
 <text x="39" y="40" font-size="18" font-weight="bold" letter-spacing="1.5" fill="#ffe4b0">DRADIS</text>
 <path d="M133 29H141L132 41H124Z M145 29H153L144 41H136Z" fill="#ffa425"/>
 <circle cx="581" cy="35" r="4" fill="#82fa9d"/><text x="592" y="39" font-size="11" letter-spacing=".7" fill="#e6dfc7">OPERATIONAL</text>
-<g clip-path="url(#fan)"><path d="M360 483 L59.76 288.02 A358 358 0 0 1 660.24 288.02 Z" fill="#0b2636" opacity=".35"/>
+<g class="interference">
+<g clip-path="url(#fan)"><path d="M360 483 L59.76 288.02 A358 358 0 0 1 660.24 288.02 Z" fill="#0b2636" opacity=".10"/>
 
 <path d="M311.36 451.41 A58 58 0 0 1 408.64 451.41" fill="none" stroke="#27bfe9" stroke-width="0.9" opacity="0.75"/>
 <path d="M261.04 418.73 A118 118 0 0 1 458.96 418.73" fill="none" stroke="#27bfe9" stroke-width="0.9" opacity="0.75"/>
@@ -86,6 +98,9 @@
 <g class="b" transform="translate(535 283)"><circle class="halo" r="19" fill="none" stroke="#ffad23" stroke-opacity=".25"/><use href="#idea" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#idea"/><path d="M12 -8L25 -21H91" fill="none" stroke="#ffc14b" stroke-width="1.2"/><text x="26" y="-25" fill="#ffd16b" font-size="12" font-weight="bold">NEW IDEA</text></g>
 <g class="c" transform="translate(425 389)"><circle class="halo" r="19" fill="none" stroke="#ffad23" stroke-opacity=".25"/><use href="#idea" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#idea"/><path d="M12 -8L25 -21H91" fill="none" stroke="#ffc14b" stroke-width="1.2"/><text x="26" y="-25" fill="#ffd16b" font-size="12" font-weight="bold">NEW IDEA</text></g>
 <circle cx="360" cy="483" r="9" fill="#20cfff" opacity=".18"/><circle cx="360" cy="483" r="4.5" fill="#a5f5ff"/>
+<g class="alert"><path d="M180 63H540L552 75V96L540 108H180L168 96V75Z" fill="#310818" stroke="#ff426e" stroke-width="2"/><path d="M178 75L188 66M178 85L198 66M542 75L532 66M542 85L522 66" stroke="#b9284c" stroke-width="1.5"/><text x="360" y="91" text-anchor="middle" font-size="23" font-weight="bold" letter-spacing="1" fill="#ff8fa7">NEW IDEA DETECTED</text></g>
+<g clip-path="url(#fan)"><rect x="17" y="17" width="686" height="506" fill="url(#scanlines)" pointer-events="none"/></g>
+</g>
 <path d="M144 506H576" stroke="#d88822" stroke-width="1.2"/>
 
 <path d="M150 506v4" stroke="#d88822"/>
@@ -103,6 +118,4 @@
 <path d="M510 506v4" stroke="#d88822"/>
 <path d="M540 506v8" stroke="#d88822"/>
 <path d="M570 506v4" stroke="#d88822"/>
-<g class="alert"><path d="M180 63H540L552 75V96L540 108H180L168 96V75Z" fill="#310818" stroke="#ff426e" stroke-width="2"/><path d="M178 75L188 66M178 85L198 66M542 75L532 66M542 85L522 66" stroke="#b9284c" stroke-width="1.5"/><text x="360" y="91" text-anchor="middle" font-size="23" font-weight="bold" letter-spacing="1" fill="#ff8fa7">NEW IDEA DETECTED</text></g>
-<rect x="17" y="17" width="686" height="506" fill="url(#scanlines)" pointer-events="none"/>
 </svg>
