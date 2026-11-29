@@ -1,5 +1,7 @@
 # Hi, I'm Ben.
 
+<img align="right" src="./svg_test.svg" width="40%" alt="An animated DRADIS scanner detecting incoming new ideas." />
+
 Principal Academic in Computer Science at Bournemouth University, UK.
 
 Teaching computing and software engineering.
@@ -12,6 +14,6 @@ Fond of spinning up ideas, tinkering with technology and seeing how far I can pu
 
 More ideas than time.
 
-<img src="./svg_test.svg" width="35%" alt="An animated DRADIS scanner detecting incoming new ideas." />
+<br clear="all" />
 
 [benjgorman.com](https://benjgorman.com)
