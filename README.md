@@ -12,6 +12,6 @@ Fond of spinning up ideas, tinkering with technology and seeing how far I can pu
 
 More ideas than time.
 
-<img src="./svg_test.svg" width="100%" alt="An animated DRADIS scanner detecting incoming new ideas." />
+<img src="./svg_test.svg" width="60%" alt="An animated DRADIS scanner detecting incoming new ideas." />
 
 [benjgorman.com](https://benjgorman.com)
